@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Delirium in Older Adults | Clinical Reasoning Series</title>
+
+<style>
+    :root{
+        --bg:#0b1220;
+        --card:#111a2e;
+        --card2:#0f172a;
+        --text:#e6edf7;
+        --muted:#a9b4c7;
+        --accent:#6ee7ff;
+        --accent2:#a78bfa;
+        --danger:#ff6b6b;
+        --ok:#34d399;
+        --warn:#fbbf24;
+        --border:rgba(255,255,255,0.08);
+        --shadow: 0 10px 30px rgba(0,0,0,0.35);
+    }
+
+    *{box-sizing:border-box;}
+    body{
+        margin:0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        background: radial-gradient(1200px 800px at 20% 0%, #162447, var(--bg));
+        color:var(--text);
+        line-height:1.7;
+    }
+
+    a{color:var(--accent); text-decoration:none;}
+    a:hover{text-decoration:underline;}
+
+    header{
+        padding:60px 20px 40px;
+        text-align:center;
+        border-bottom:1px solid var(--border);
+    }
+
+    .title{
+        font-size:2.2rem;
+        font-weight:800;
+        letter-spacing:0.3px;
+    }
+
+    .subtitle{
+        margin-top:10px;
+        color:var(--muted);
+        font-size:1.05rem;
+    }
+
+    .container{
+        max-width:1100px;
+        margin:auto;
+        padding:20px;
+    }
+
+    .grid{
+        display:grid;
+        grid-template-columns: 1fr;
+        gap:20px;
+    }
+
+    .card{
+        background:linear-gradient(180deg, var(--card), var(--card2));
+        border:1px solid var(--border);
+        border-radius:16px;
+        padding:20px;
+        box-shadow:var(--shadow);
+    }
+
+    .profile{
+        display:flex;
+        gap:20px;
+        align-items:center;
+        flex-wrap:wrap;
+    }
+
+    .profile img{
+        width:110px;
+        height:110px;
+        border-radius:16px;
+        object-fit:cover;
+        border:2px solid var(--accent);
+    }
+
+    .badge{
+        display:inline-block;
+        padding:5px 10px;
+        border-radius:999px;
+        background:rgba(110,231,255,0.1);
+        border:1px solid rgba(110,231,255,0.3);
+        color:var(--accent);
+        font-size:12px;
+        margin:3px;
+    }
+
+    h2{
+        color:var(--accent);
+        margin-top:0;
+    }
+
+    h3{
+        color:var(--accent2);
+    }
+
+    table{
+        width:100%;
+        border-collapse:collapse;
+        margin-top:10px;
+        overflow:hidden;
+        border-radius:10px;
+    }
+
+    th, td{
+        padding:12px;
+        border:1px solid var(--border);
+        vertical-align:top;
+        font-size:0.95rem;
+    }
+
+    th{
+        background:rgba(255,255,255,0.04);
+        color:var(--accent);
+    }
+
+    .tag-danger{color:var(--danger);}
+    .tag-ok{color:var(--ok);}
+    .tag-warn{color:var(--warn);}
+
+    .callout{
+        border-left:4px solid var(--accent);
+        padding:12px 15px;
+        background:rgba(110,231,255,0.08);
+        border-radius:10px;
+        margin:10px 0;
+    }
+
+    .warning{
+        border-left:4px solid var(--warn);
+        background:rgba(251,191,36,0.08);
+    }
+
+    .danger{
+        border-left:4px solid var(--danger);
+        background:rgba(255,107,107,0.08);
+    }
+
+    ul{padding-left:20px;}
+
+    footer{
+        text-align:center;
+        padding:40px 20px;
+        color:var(--muted);
+        border-top:1px solid var(--border);
+        margin-top:40px;
+    }
+
+    .small{
+        font-size:0.9rem;
+        color:var(--muted);
+    }
+
+    @media (max-width:600px){
+        .title{font-size:1.6rem;}
+        .profile{flex-direction:column; align-items:flex-start;}
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="title">Clinical Reasoning & Medical Education Series</div>
+    <div class="subtitle">Exploring Medicine Through Clinical Reasoning, Evidence, and Compassionate Care</div>
+</header>
+
+<div class="container grid">
+
+    <!-- HERO TOPIC -->
+    <div class="card">
+        <h2>Delirium in Older Adults</h2>
+        <p class="small">
+            A practical, bedside-oriented approach to acute confusion in elderly patients — focusing on recognition, causes, and immediate management in real-world clinical settings.
+        </p>
+    </div>
+
+    <!-- AUTHOR PROFILE -->
+    <div class="card profile">
+        <img src="https://i.ibb.co/YFQ2M7Jp/IMG-20230818-WA0013.jpg" alt="Dr. Hamid Fazal">
+        <div>
+            <h2>Dr. Hamid Fazal</h2>
+            <p><b>MBBS, MD, ECFMG Certified, PGD (Nutrition)</b></p>
+
+            <div>
+                <span class="badge">Internal Medicine</span>
+                <span class="badge">Psychiatry</span>
+                <span class="badge">Neuropsychiatry</span>
+                <span class="badge">Cognitive Aging</span>
+                <span class="badge">CKD Care</span>
+                <span class="badge">Medical Education</span>
+            </div>
+
+            <p class="small" style="margin-top:10px;">
+                <i>"Exploring medicine through clinical reasoning, evidence, and compassionate care."</i>
+            </p>
+
+            <div class="callout warning">
+                <b>Author Bio:</b><br/>
+                <!-- IMPORTANT: PASTE FULL BIO FROM CGA PAGE WITHOUT CHANGES -->
+                <span class="small">
+                    [PASTE FULL AUTHOR BIO FROM PREVIOUS CGA PAGE HERE WITHOUT ANY EDITING OR SHORTENING]
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- LEARNING OBJECTIVES -->
+    <div class="card">
+        <h2>Learning Objectives</h2>
+        <ul>
+            <li>Recognize delirium as an acute medical emergency at the bedside</li>
+            <li>Differentiate delirium from dementia and depression</li>
+            <li>Identify predisposing and precipitating risk factors</li>
+            <li>Apply bedside tools (CAM, 4AT) for diagnosis</li>
+            <li>Develop a structured approach to investigation and management</li>
+            <li>Avoid common cognitive and prescribing errors</li>
+        </ul>
+    </div>
+
+    <!-- CLINICAL SCENARIO -->
+    <div class="card">
+        <h2>Clinical Scenario</h2>
+        <div class="callout danger">
+            An 82-year-old admitted for pneumonia becomes acutely confused on day 2 of admission. He is disoriented, intermittently agitated, and later becomes quiet and withdrawn. Nursing staff report fluctuating attention and reversed sleep cycle.
+        </div>
+        <p>
+            This is a classic presentation of delirium — not a psychiatric diagnosis in isolation, but a <b>manifestation of underlying medical illness</b>.
+        </p>
+    </div>
+
+    <!-- DEFINITION -->
+    <div class="card">
+        <h2>What is Delirium?</h2>
+        <p>
+            Delirium is an <b>acute, fluctuating disturbance of attention and awareness</b> caused by an underlying medical condition, medication, or physiological stressor.
+        </p>
+        <div class="callout">
+            Key concept: <b>Delirium is always secondary until proven otherwise.</b>
+        </div>
+    </div>
+
+    <!-- TABLE DIFFERENTIAL -->
+    <div class="card">
+        <h2>Delirium vs Dementia vs Depression</h2>
+        <table>
+            <tr>
+                <th>Feature</th>
+                <th>Delirium</th>
+                <th>Dementia</th>
+                <th>Depression</th>
+            </tr>
+            <tr>
+                <td>Onset</td>
+                <td class="tag-danger">Acute (hours–days)</td>
+                <td>Chronic (months–years)</td>
+                <td>Subacute</td>
+            </tr>
+            <tr>
+                <td>Attention</td>
+                <td class="tag-danger">Impaired (core feature)</td>
+                <td>Usually intact early</td>
+                <td>Reduced due to low motivation</td>
+            </tr>
+            <tr>
+                <td>Course</td>
+                <td>Fluctuating</td>
+                <td>Progressive decline</td>
+                <td>Variable</td>
+            </tr>
+            <tr>
+                <td>Consciousness</td>
+                <td>Altered</td>
+                <td>Clear until late</td>
+                <td>Clear</td>
+            </tr>
+            <tr>
+                <td>Reversibility</td>
+                <td class="tag-ok">Often reversible</td>
+                <td>Usually irreversible</td>
+                <td>Treatable</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- RISK FACTORS -->
+    <div class="card">
+        <h2>Risk Factors</h2>
+        <h3>Predisposing</h3>
+        <ul>
+            <li>Advanced age</li>
+            <li>Dementia</li>
+            <li>Frailty / malnutrition</li>
+            <li>Chronic illness (CKD, heart failure)</li>
+        </ul>
+
+        <h3>Precipitating</h3>
+        <ul>
+            <li>Infections (UTI, pneumonia)</li>
+            <li>Medications (anticholinergics, opioids)</li>
+            <li>Electrolyte imbalance</li>
+            <li>Hypoxia, dehydration</li>
+            <li>Surgery / anesthesia</li>
+        </ul>
+    </div>
+
+    <!-- MNEMONIC -->
+    <div class="card">
+        <h2>Causes Mnemonic: “DELIRIUM”</h2>
+        <ul>
+            <li><b>D</b>rugs (anticholinergics, sedatives)</li>
+            <li><b>E</b>lectrolyte imbalance</li>
+            <li><b>L</b>ung disease / hypoxia</li>
+            <li><b>I</b>nfection</li>
+            <li><b>R</b>etention (urinary/fecal)</li>
+            <li><b>I</b>schemia (stroke, MI)</li>
+            <li><b>U</b>remia / liver failure</li>
+            <li><b>M</b>etabolic (glucose, thyroid)</li>
+        </ul>
+    </div>
+
+    <!-- FEATURES -->
+    <div class="card">
+        <h2>Clinical Features</h2>
+        <ul>
+            <li>Inattention (core feature)</li>
+            <li>Disorganized thinking</li>
+            <li>Altered level of consciousness</li>
+            <li>Sleep–wake cycle disturbance</li>
+            <li>Perceptual disturbances (hallucinations)</li>
+        </ul>
+
+        <div class="callout warning">
+            <b>Subtypes:</b> Hyperactive, Hypoactive (most missed), Mixed
+        </div>
+    </div>
+
+    <!-- DIAGNOSIS TOOLS -->
+    <div class="card">
+        <h2>Bedside Diagnosis Tools</h2>
+
+        <h3>CAM (Confusion Assessment Method)</h3>
+        <ul>
+            <li>Acute onset + fluctuating course</li>
+            <li>Inattention</li>
+            <li>Disorganized thinking</li>
+            <li>Altered consciousness</li>
+        </ul>
+
+        <h3>4AT (Rapid screening)</h3>
+        <ul>
+            <li>Alertness</li>
+            <li>AMT4 (orientation)</li>
+            <li>Attention (months backward)</li>
+            <li>Acute change or fluctuating course</li>
+        </ul>
+    </div>
+
+    <!-- MANAGEMENT -->
+    <div class="card">
+        <h2>Stepwise Clinical Approach</h2>
+
+        <h3>1. Immediate Assessment</h3>
+        <ul>
+            <li>ABC stabilization</li>
+            <li>Check vitals, oxygen saturation</li>
+            <li>Glucose bedside check</li>
+        </ul>
+
+        <h3>2. Red Flags</h3>
+        <ul>
+            <li>Hypoxia</li>
+            <li>Sepsis suspicion</li>
+            <li>Stroke features</li>
+            <li>Severe agitation risking harm</li>
+        </ul>
+
+        <h3>3. Investigations</h3>
+        <ul>
+            <li>CBC, CRP</li>
+            <li>U&E, LFTs</li>
+            <li>Urinalysis</li>
+            <li>Chest X-ray</li>
+            <li>ECG</li>
+        </ul>
+
+        <div class="callout">
+            Treat the cause — not the behavior.
+        </div>
+    </div>
+
+    <!-- MANAGEMENT CONTINUED -->
+    <div class="card">
+        <h2>Management Strategy</h2>
+
+        <h3>Non-Pharmacological (First-line)</h3>
+        <ul>
+            <li>Reorientation (clock, family presence)</li>
+            <li>Sleep hygiene</li>
+            <li>Hydration & nutrition</li>
+            <li>Early mobilization</li>
+            <li>Reduce sensory deprivation (glasses/hearing aids)</li>
+        </ul>
+
+        <h3>Pharmacological (ONLY if necessary)</h3>
+        <ul>
+            <li>Low-dose antipsychotics for severe agitation</li>
+            <li>Avoid benzodiazepines (except alcohol withdrawal)</li>
+        </ul>
+
+        <div class="callout danger">
+            Avoid sedating the patient unless safety is at risk.
+        </div>
+    </div>
+
+    <!-- ICU PREVENTION -->
+    <div class="card">
+        <h2>Prevention in Hospital / ICU</h2>
+        <ul>
+            <li>Orientation protocols</li>
+            <li>Sleep protection strategies</li>
+            <li>Early mobilization</li>
+            <li>Adequate pain control</li>
+            <li>Minimize catheters and restraints</li>
+        </ul>
+    </div>
+
+    <!-- CLINICAL REASONING -->
+    <div class="card">
+        <h2>Clinical Reasoning</h2>
+        <p>
+            Delirium is a <b>medical emergency because it reflects acute brain dysfunction</b>. It often signals serious underlying pathology such as sepsis, hypoxia, or metabolic failure.
+        </p>
+
+        <p>
+            It is frequently missed because:
+        </p>
+        <ul>
+            <li>Hypoactive delirium mimics depression or fatigue</li>
+            <li>Symptoms fluctuate during the day</li>
+            <li>Older adults already have baseline cognitive impairment</li>
+        </ul>
+
+        <div class="callout warning">
+            The error is treating agitation — instead of treating the cause.
+        </div>
+    </div>
+
+    <!-- PITFALLS -->
+    <div class="card">
+        <h2>Common Pitfalls</h2>
+        <ul>
+            <li>Misdiagnosing as dementia progression</li>
+            <li>Overusing sedatives</li>
+            <li>Missing infection or metabolic cause</li>
+            <li>Ignoring medication side effects</li>
+        </ul>
+    </div>
+
+    <!-- PEARLS -->
+    <div class="card">
+        <h2>Clinical Pearls</h2>
+        <div class="callout">
+            • Delirium is always secondary until proven otherwise<br/>
+            • Hypoactive delirium is most commonly missed<br/>
+            • Medication review is critical in every case
+        </div>
+    </div>
+
+    <!-- TAKE HOME -->
+    <div class="card">
+        <h2>Take-Home Messages</h2>
+        <ul>
+            <li>Delirium = acute brain failure due to medical illness</li>
+            <li>Always search for reversible causes</li>
+            <li>CAM and 4AT are essential bedside tools</li>
+            <li>Non-pharmacological care is first-line</li>
+            <li>Avoid unnecessary sedation</li>
+            <li>Think “cause first, behavior second”</li>
+        </ul>
+    </div>
+
+    <!-- REFERENCES -->
+    <div class="card">
+        <h2>References & Further Reading</h2>
+        <ul>
+            <li>American Psychiatric Association – DSM-5 Criteria for Delirium</li>
+            <li>NICE Guidelines: Delirium – prevention, diagnosis and management</li>
+            <li>Inouye SK. Delirium in older persons. NEJM</li>
+            <li>4AT Rapid Clinical Test for Delirium Screening</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p><b>Dr. Hamid Fazal's Clinical Reasoning & Medical Education Series</b></p>
+    <p class="small">Exploring Medicine Through Clinical Reasoning, Evidence, and Compassionate Care</p>
+</footer>
+
+</body>
+</html>
